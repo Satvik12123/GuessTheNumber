@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Ultimate Guessing Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="game-box">
+    <h2 id="title">Guess the Number</h2>
+
+    <div class="difficulty">
+      <button onclick="setDifficulty(50)">Easy (1–50)</button>
+      <button onclick="setDifficulty(100)">Medium (1–100)</button>
+      <button onclick="setDifficulty(500)">Hard (1–500)</button>
+      <button onclick="setDifficulty(1000)">Impossible (1–1000)</button>
+    </div>
+
+    <p id="rangeText">Guess a number between 1 and 100</p>
+
+    <input type="number" id="guess" placeholder="Enter guess">
+    <button id="submitBtn">Submit Guess</button>
+
+    <p id="result"></p>
+    <p id="hint"></p>
+
+    <div id="lives"></div>
+
+    <div class="temp-bar">
+      <div class="temp-fill" id="tempFill"></div>
+    </div>
+
+    <p id="history"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
